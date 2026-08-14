@@ -1,10 +1,12 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import React from 'react';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
+      <Text>Oie amo técnico!</Text>
+      <Text style={{ backgroundColor: 'pink' }}>E é por isso que vou tirar PD!</Text>
       <StatusBar style="auto" />
     </View>
   );
